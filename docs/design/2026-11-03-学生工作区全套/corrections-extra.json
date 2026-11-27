@@ -1,0 +1,12 @@
+[
+  {
+    "screen": "08-海报详情与局部修改",
+    "prompt": "Use case precise-object-edit, UI correction. Preserve this exact UI screenshot, composition, image, text, avatars, layout, all details. Change ONLY the checkbox row '另存为新版本' in the right inspector: remove the empty checkbox and replace the row with a small fixed gray lock/check icon and text '修改自动保存为新版本'. This is an immutable product rule, not an option. Do not alter anything else. Do not crop. Keep all version thumbnails and source version lock.",
+    "source": "/Users/evennazhang/.codex/generated_images/01a18bda-2c73-7450-a2ed-7d06cc69f630/exec-7a90c228-265e-43a1-93d1-82b0a32c2c94.png"
+  },
+  {
+    "screen": "09-网页与代码",
+    "prompt": "Use case: ui-mockup layout correction. Redesign THIS exact morrow webpage editor screenshot to be MUCH calmer. Keep the same warm white, thin dividers, tiny photo avatars, lunar webpage artwork and Chinese labels. Crucial changes: REMOVE THE ENTIRE giant three-card poster/web version stack occupying the TOP HALF. Version stacks belong on canvas, NOT on the editor page. Replace that top half with useful full-height editor space. Top below app breadcrumb: a modest '交互网页原型' title and a SMALL v4 dropdown with last editor avatar, just one short row. Then immediately full-height work area. Left narrow sidebar: only files App.jsx, index.css, components; remove unrelated project links, team member list, related projects. Center is a LARGE webpage live preview (~60% app), preview/code tabs allow code to be hidden; show a slim code editor strip 180px alongside preview, not a huge wall of text. Right is ONE 320px Agent collaboration drawer with two short human/AI messages, current selected element chip, output version and one bottom composer. Remove the extra composer under webpage preview; ONLY ONE input in right drawer. Webpage preview should be generous, show moon landscape and '写一封，从月球寄回家的信', a lightly outlined '开始阅读' button selected with small handles. Total top header 60px, editor title row 56px, then entire rest screen editing. No hero area, no duplicate web previews outside live preview, no tilted cards in this focused editor, no crowded cards. One landscape 16:10 premium real application screenshot.",
+    "source": "/Users/evennazhang/.codex/generated_images/01a18bda-2c73-7450-a2ed-7d06cc69f630/exec-62087139-975e-4787-8804-9f740b4f17bb.png"
+  }
+]

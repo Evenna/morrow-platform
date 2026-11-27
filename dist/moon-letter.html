@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3eee6">
+<title>月球上的一封家书 · 声音体验</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#292722;background:#f3eee6;font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif}
+body{margin:0}
+header,main,footer{width:min(1216px,calc(100% - 96px));margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;min-height:78px;border-bottom:1px solid #d8cfc3;font-size:13px;color:#685e53}
+a{color:inherit;text-underline-offset:4px}
+header strong{font-size:14px;color:#292722}
+.hero{display:grid;grid-template-columns:.85fr 1.15fr;min-height:595px;align-items:stretch;padding:42px 0 34px;gap:48px}
+.hero-copy{align-self:center}
+.eyebrow{color:#765b40;font-size:12px;letter-spacing:.14em;margin:0 0 18px}
+h1{font-family:"Songti SC","Noto Serif SC",serif;font-weight:500;font-size:clamp(43px,5.6vw,88px);line-height:1.02;letter-spacing:-.07em;margin:0}
+.subtitle{font:italic clamp(20px,2.25vw,32px)/1.25 Georgia,serif;color:#6b5747;margin:17px 0 22px}
+.intro{font-size:15px;max-width:25em;color:#554b43;margin:0 0 27px}
+.hero figure{margin:0;position:relative;min-height:430px;border-radius:4px;overflow:hidden;background:#2a2524}
+.hero img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:52% center}
+figcaption{position:absolute;bottom:16px;left:18px;color:#fff2df;background:#271e19ce;border-radius:4px;font-size:11px;padding:5px 9px}
+.listen{max-width:390px;border-top:1px solid #d8cfc3;padding-top:12px}
+.listen strong{font-size:14px}
+.listen p{margin:3px 0 9px;color:#63564a;font-size:12px}
+audio{display:block;width:100%;height:44px}
+details{margin-top:12px;font-size:12px;color:#594c43}
+summary{cursor:pointer}
+details p{margin:5px 0}
+.context{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:24px 0 32px;border-top:1px solid #d8cfc3}
+.context h2{margin:0 0 6px;font-size:14px}
+.context p{margin:0;color:#554b43;font-size:13px}
+footer{border-top:1px solid #d8cfc3;padding:18px 0 24px;font-size:12px;color:#685e53}
+@media(max-width:760px){header,main,footer{width:calc(100% - 40px)}header{min-height:60px}.hero{grid-template-columns:1fr;min-height:0;gap:27px;padding-top:30px}.hero figure{min-height:0;aspect-ratio:4/3}.context{grid-template-columns:1fr;gap:15px}}
+</style>
+</head>
+<body>
+<header><strong>月球上的一封家书</strong><a href="./?workshop">返回工作坊 ↗</a></header>
+<main>
+<section class="hero">
+<div class="hero-copy">
+<p class="eyebrow">月面驻留 · 课堂设计提案</p>
+<h1>月球上的<br>一封家书</h1>
+<p class="subtitle" lang="en">A Letter from the Moon</p>
+<p class="intro">结束轮班后，按一下播放器。地球上的一段日常，就能在月面的床边听见。</p>
+<section class="listen" aria-label="收听声音家书">
+<strong>今晚的家书 · 厨房里的灯</strong>
+<p>合成语音 · 课堂体验样本</p>
+<audio controls preload="metadata" src="assets/moon-letter-sample.m4a" aria-label="播放《厨房里的灯》"></audio>
+<details><summary>查看家书文字</summary><p>今天收拾厨房的时候，我把你常用的那只杯子也洗了。水开的时候，窗外刚好开始下雨。我留了一盏灯，想让你知道，家里一切都好。你也早点休息。晚安。</p></details>
+</section>
+</div>
+<figure><img src="assets/lunar-audio-prototype.jpg" alt="月面舱位的床边，一台织物包覆的声音播放器亮着暖色小灯"><figcaption>织物外壳 · 触感按键 · 暖色状态灯</figcaption></figure>
+</section>
+<section class="context" aria-label="设计说明">
+<div><h2>使用情境</h2><p>月面驻留者结束轮班，在私人舱位里有几分钟独处。</p></div>
+<div><h2>体验流程</h2><p>家人在地球录下短消息。驻留者睡前按一下实体键，听完后设备回到待机。</p></div>
+<div><h2>课堂验证</h2><p>让体验者分别听家人语音和日常环境声，记录他们愿意再次播放哪一种。</p></div>
+</section>
+</main>
+<footer>太空未来设计工作坊 · 概念原型</footer>
+</body>
+</html>

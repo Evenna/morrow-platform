@@ -1,0 +1,7 @@
+[
+  {
+    "screen": "05-AI讨论与执行",
+    "prompt": "Use case: precise-object-edit, UI mockup correction. Edit this exact application screenshot. Remove ONLY the large bottom input composer located on the LEFT canvas area (the one with 研究笔记 v2 and 海报 v4 chips and the black send button on the left/main canvas). Replace its area with the same clean pale neutral canvas background. Keep the small floating tool shelf above it. PRESERVE the single input composer at the bottom of the RIGHT conversation drawer. All other UI, content, typography, avatars, tilted stack artworks, layout and positions remain unchanged. Goal: one input composer total, in conversation drawer. Do not crop. Do not add anything.",
+    "source": "/Users/evennazhang/.codex/generated_images/01a18bda-2c73-7450-a2ed-7d06cc69f630/exec-e4161885-7bb2-4f15-a26f-ac2d847d11e7.png"
+  }
+]

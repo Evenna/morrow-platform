@@ -1,0 +1,30 @@
+flowchart TB
+    T["教师端"] --> HOME["教学工作台"]
+    T --> ASSET["教学资产"]
+    T --> WORKSHOP["工作坊"]
+    T --> CLASS["班级"]
+    T --> REVIEW["评审"]
+    HOME --> TODO["今日课程 / 待审核 / 学生求助"]
+    ASSET --> MATERIAL["Skill、知识库、课程材料<br/>案例、模板、评分量表"]
+    MATERIAL -.->|"选择复用"| BUILDER
+    WORKSHOP --> TEMPLATE["工作坊模板"]
+    TEMPLATE --> BUILDER["AI 备课与流程编排"]
+    BUILDER --> CONFIG["阶段配置侧栏<br/>目标、任务、资料、产出<br/>导师、工具、审核规则"]
+    BUILDER --> PREVIEW["学生视角预览"]
+    PREVIEW --> PUBLISH["发布开课<br/>班级、时间、分组、预算"]
+    WORKSHOP --> RUN["实际开课详情"]
+    PUBLISH --> RUN
+    RUN --> OVERVIEW["概览<br/>当前阶段、卡点、待处理"]
+    RUN --> STAGES["阶段任务<br/>开放、截止、提交要求"]
+    RUN --> GROUP["小组与项目<br/>成员、进度、求助"]
+    RUN --> SESSION["课堂场次<br/>安排、进入、课后记录"]
+    RUN --> SUBMISSIONS["阶段成果<br/>待审核、需修改、已通过"]
+    RUN --> RESOURCE["资源与额度<br/>资料、工具、分配与消耗"]
+    SESSION --> LIVE["课堂现场<br/>讲解、任务、展示、签到<br/>举手、点名、计时、求助"]
+    SUBMISSIONS --> MARK["成果审核<br/>作品快照、量表、批注<br/>通过 / 退回修改"]
+    CLASS --> CLASSDETAIL["班级详情<br/>成员、分组、参加的工作坊"]
+    CLASSDETAIL -.->|"分组并关联项目"| GROUP
+    REVIEW --> REVIEWDETAIL["评审活动<br/>作品版本、量表、评委分配"]
+    REVIEWDETAIL --> RESULT["进度与结果<br/>缺评处理、汇总、发布"]
+    TODO -.->|"进入上课"| LIVE
+    TODO -.->|"进入批改"| MARK

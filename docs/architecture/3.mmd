@@ -1,0 +1,13 @@
+flowchart TB
+    J["评委端"] --> LIST["我的评审任务"]
+    LIST --> PENDING["待评分"]
+    LIST --> DRAFT["评分草稿"]
+    LIST --> DONE["已提交"]
+    PENDING --> DETAIL["作品详情<br/>指定版本、展示资料、评分标准"]
+    DRAFT -.->|"继续评分"| DETAIL
+    DETAIL --> SCORE["评分面板<br/>各项分数、评语、依据"]
+    SCORE --> SAVE["暂存"]
+    SCORE --> CONFIRM["检查并提交"]
+    SAVE -.-> DRAFT
+    CONFIRM --> DONE
+    DONE -.->|"按活动规则允许修改"| DETAIL

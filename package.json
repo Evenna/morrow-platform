@@ -1,0 +1,16 @@
+{
+  "name": "morrow-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check dist/app.js && node --check dist/model.js && node check-model.mjs && node --check dist/workshop.js && node --check dist/workshop-model.js && node check-workshop.mjs",
+    "build:worker": "node scripts/build-worker.mjs",
+    "check:backend": "npm run build:worker && node check-backend.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
+    "preview": "python3 -m http.server 8840 --directory dist"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
