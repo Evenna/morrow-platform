@@ -1,6 +1,6 @@
 import {bootWorkspace,queueWorkspaceSync} from './student-sync.js?v=1';
 import {storeFile,readFile} from './student-files.js?v=2';
-import {installStudentPages} from './student-pages.js?v=cloud-1';
+import {installStudentPages} from './student-pages.js?v=student-2';
 import{uid,seed,caseResearch,caseConcept,latest,related,addThread,saveVersion,updateDraft,keepDraft,attach,classifyIntent}from'./model.js?v=canvas-5';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 await bootWorkspace();
@@ -277,7 +277,7 @@ window.morrowWorkshop.workbench = {
   }
 };
 
-const studentPages=installStudentPages({state,getProject:p,getProjectId:()=>project,openProject:switchProject,preview,dialog,close,persist,download:id=>{const u=state.projects.team.uploads.find(item=>item.id===id);if(u)downloadAttachment(u);},author:()=>identity,toast,escape:esc});
+const studentPages=installStudentPages({art:artwork,state,getProject:p,getProjectId:()=>project,openProject:switchProject,preview,dialog,close,persist,download:id=>{const u=state.projects.team.uploads.find(item=>item.id===id);if(u)downloadAttachment(u);},author:()=>identity,toast,escape:esc});
 document.addEventListener('input',e=>{
  if(e.target.id!=='library-query')return;
  const query=e.target.value.trim().toLowerCase();
